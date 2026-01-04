@@ -1,0 +1,6 @@
+torch
+transformers
+deep-translator
+gtts
+gradio
+Pillow
